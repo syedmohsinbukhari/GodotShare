@@ -1,0 +1,16 @@
+# OS X
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserdata/
+xcuserdata/
+*.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+*.xcuserstate
+*.xcshareddata/SwiftPM/configuration/control-cache
+*.xcshareddata/SwiftPM/configuration/package.resolved
+
+# Built products
+GodotShare.xcframework/
